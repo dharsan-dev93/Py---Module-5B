@@ -1,19 +1,34 @@
-# NumPy Program: Column-wise Sorting of a 2D Array
+## NumPy Program: Column-wise Sorting of a 2D Array
 
-## 🎯 Aim
-To write a **NumPy** program that sorts the elements in each column of a given 2D array in ascending order.
+### Aim
+To sort the elements in each column of a 2D NumPy array in ascending order.
 
-## 🧠 Algorithm
+### Algorithm
+1. Import NumPy.
+2. Create a two-dimensional array.
+3. Use `np.sort()` with `axis=0` to sort each column.
+4. Print the original and sorted arrays.
 
-1. **Import NumPy**: Start by importing the NumPy library.
-2. **Get Input**: Accept a 2D NumPy array from the user.
-3. **Sort Column-wise**: Use the `np.sort()` function with `axis=0` to sort each column in ascending order.
-4. **Store Result**: Store the sorted result in a new array.
-5. **Display Output**: Print the original array and the column-wise sorted array.
+### Program
+```python
+import numpy as np
 
-## 🧾 Program
-Add code here
+arr = np.array([[9, 3, 7],
+                [4, 8, 2],
+                [6, 1, 5]])
 
-## Output
+sorted_arr = np.sort(arr, axis=0)
 
-## Result
+print("Original array:")
+print(arr)
+print("Array after sorting each column:")
+print(sorted_arr)
+```
+
+![Program screenshot](images/01_column_wise_sorting_program.png)
+
+### Output
+![Output screenshot](images/01_column_wise_sorting_output.png)
+
+### Result
+The 2D array was sorted column-wise in ascending order successfully.
