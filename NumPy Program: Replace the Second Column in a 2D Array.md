@@ -21,6 +21,7 @@ temp_arr = np.delete(arr, 1, axis=1) updated_arr = np.insert(temp_arr, 1, new_co
 
 print(updated_arr)
 ### Output
+<img width="620" height="578" alt="23" src="https://github.com/user-attachments/assets/a80d1bc2-1e69-4a88-a385-c4f36cb8968f" />
 
 ### Result
 The second column was replaced with the new column successfully.
