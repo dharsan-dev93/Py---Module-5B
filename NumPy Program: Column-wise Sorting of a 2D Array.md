@@ -10,25 +10,15 @@ To sort the elements in each column of a 2D NumPy array in ascending order.
 4. Print the original and sorted arrays.
 
 ### Program
-```python
 import numpy as np
 
-arr = np.array([[9, 3, 7],
-                [4, 8, 2],
-                [6, 1, 5]])
+rows = int(input()) cols = int(input()) elements = [int(input()) for _ in range(rows * cols)] arr = np.array(elements).reshape(rows, cols)
 
 sorted_arr = np.sort(arr, axis=0)
 
-print("Original array:")
-print(arr)
-print("Array after sorting each column:")
-print(sorted_arr)
-```
-
-![Program screenshot](images/01_column_wise_sorting_program.png)
-
+print(arr) print(sorted_arr)
 ### Output
-![Output screenshot](images/01_column_wise_sorting_output.png)
+
 
 ### Result
 The 2D array was sorted column-wise in ascending order successfully.
