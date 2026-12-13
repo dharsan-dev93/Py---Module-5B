@@ -11,25 +11,16 @@ To replace the second column of a 2D array with a new column.
 5. Display the updated array.
 
 ### Program
-```python
 import numpy as np
 
-arr = np.array([[1, 2, 3],
-                [4, 5, 6],
-                [7, 8, 9]])
-new_column = np.array([20, 50, 80])
+rows = int(input()) cols = int(input()) elements = [int(input()) for _ in range(rows * cols)] arr = np.array(elements).reshape(rows, cols)
 
-arr = np.delete(arr, 1, axis=1)
-arr = np.insert(arr, 1, new_column, axis=1)
+new_col_elements = [int(input()) for _ in range(rows)] new_col = np.array(new_col_elements)
 
-print("Updated array:")
-print(arr)
-```
+temp_arr = np.delete(arr, 1, axis=1) updated_arr = np.insert(temp_arr, 1, new_col, axis=1)
 
-![Program screenshot](images/03_replace_column_program.png)
-
+print(updated_arr)
 ### Output
-![Output screenshot](images/03_replace_column_output.png)
 
 ### Result
 The second column was replaced with the new column successfully.
