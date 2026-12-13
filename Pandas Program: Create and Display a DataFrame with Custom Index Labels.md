@@ -19,6 +19,7 @@ labels = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j']
 
 df = pd.DataFrame(exam_data, index=labels) print(df)
 ### Output
+<img width="1151" height="610" alt="24" src="https://github.com/user-attachments/assets/521d1810-5e64-403e-aee4-7aa61de81b1c" />
 
 ### Result
 The DataFrame was created and displayed with the custom index labels successfully.
