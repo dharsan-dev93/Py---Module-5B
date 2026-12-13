@@ -11,30 +11,14 @@ To combine two Pandas DataFrames row-wise into one DataFrame.
 5. Display the combined DataFrame.
 
 ### Program
-```python
 import pandas as pd
 
-student_data1 = {
-    'student_id': ['S1', 'S2', 'S3', 'S4'],
-    'name': ['Alice', 'Bob', 'Charlie', 'David'],
-    'marks': [85, 90, 78, 92]
-}
-student_data2 = {
-    'student_id': ['S5', 'S6', 'S7', 'S8'],
-    'name': ['Eva', 'Frank', 'Grace', 'Henry'],
-    'marks': [88, 76, 95, 81]
-}
+student_data1 = pd.DataFrame({ 'student_id': ['S1', 'S2', 'S3', 'S4'], 'name': ['Danniella Fenton', 'Ryder Storey', 'Bryce Jensen', 'Edith Potts'], 'marks': [200, 210, 190, 222] })
 
-df1 = pd.DataFrame(student_data1)
-df2 = pd.DataFrame(student_data2)
-result = pd.concat([df1, df2], axis=0, ignore_index=True)
-print(result)
-```
+student_data2 = pd.DataFrame({ 'student_id': ['S5', 'S6', 'S7', 'S8'], 'name': ['Scarlette Fisher', 'Carla Williamson', 'Dante Morse', 'Kaiser William'], 'marks': [201, 200, 198, 219] })
 
-![Program screenshot](images/05_join_dataframes_program.png)
-
+combined_df = pd.concat([student_data1, student_data2], axis=0) print(combined_df)
 ### Output
-![Output screenshot](images/05_join_dataframes_output.png)
 
 ### Result
 Both DataFrames were combined row-wise successfully.
