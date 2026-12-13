@@ -19,6 +19,7 @@ sorted_arr = np.sort(arr, axis=0)
 print(arr) print(sorted_arr)
 ### Output
 
+<img width="588" height="682" alt="21" src="https://github.com/user-attachments/assets/7d1a8517-4175-41d5-b4ce-9662cfca2aaa" />
 
 ### Result
 The 2D array was sorted column-wise in ascending order successfully.
