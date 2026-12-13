@@ -19,6 +19,7 @@ student_data2 = pd.DataFrame({ 'student_id': ['S5', 'S6', 'S7', 'S8'], 'name': [
 
 combined_df = pd.concat([student_data1, student_data2], axis=0) print(combined_df)
 ### Output
+<img width="842" height="607" alt="25" src="https://github.com/user-attachments/assets/5a0258ea-21c4-4d4f-bb11-bd9f2d08a5c6" />
 
 ### Result
 Both DataFrames were combined row-wise successfully.
