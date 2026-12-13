@@ -17,6 +17,7 @@ x = np.array([10, 5, 8, 2]) y = np.array([6, 5, 9, 1])
 
 indices = np.where((x > y) | (x == y)) print(indices)
 ### Output
+<img width="447" height="246" alt="22" src="https://github.com/user-attachments/assets/a53bc454-5b5a-4e37-b9ba-95f5709a52f2" />
 
 ### Result
 The indices satisfying the condition `x >= y` were found successfully.
