@@ -11,25 +11,14 @@ To create a Pandas DataFrame from a dictionary and assign custom row index label
 5. Display the DataFrame.
 
 ### Program
-```python
-import pandas as pd
+import numpy as np import pandas as pd
 
-exam_data = {
-    'name': ['Anastasia', 'Dima', 'Katherine', 'James'],
-    'score': [12.5, 9.0, 16.5, 11.0],
-    'attempts': [1, 3, 2, 2],
-    'qualify': ['yes', 'no', 'yes', 'yes']
-}
-labels = ['a', 'b', 'c', 'd']
+exam_data = { 'name': ['Anastasia', 'Dima', 'Katherine', 'James', 'Emily', 'Michael', 'Matthew', 'Laura', 'Kevin', 'Jonas'], 'score': [12.5, 9.0, 16.5, np.nan, 9.0, 20.0, 14.5, np.nan, 8.0, 19.0], 'attempts': [1, 3, 2, 3, 2, 3, 1, 1, 2, 1], 'qualify': ['yes', 'no', 'yes', 'no', 'no', 'yes', 'yes', 'no', 'no', 'yes'] }
 
-df = pd.DataFrame(exam_data, index=labels)
-print(df)
-```
+labels = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j']
 
-![Program screenshot](images/04_custom_index_dataframe_program.png)
-
+df = pd.DataFrame(exam_data, index=labels) print(df)
 ### Output
-![Output screenshot](images/04_custom_index_dataframe_output.png)
 
 ### Result
 The DataFrame was created and displayed with the custom index labels successfully.
