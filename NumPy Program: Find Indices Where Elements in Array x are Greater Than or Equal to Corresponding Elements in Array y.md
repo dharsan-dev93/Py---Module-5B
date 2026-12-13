@@ -11,23 +11,12 @@ To find indices where each element in array `x` is greater than or equal to its 
 5. Display the result.
 
 ### Program
-```python
 import numpy as np
 
-x = np.array([10, 20, 30, 40, 50])
-y = np.array([15, 20, 25, 35, 60])
+x = np.array([10, 5, 8, 2]) y = np.array([6, 5, 9, 1])
 
-indices = np.where(x >= y)[0]
-
-print("Array x:", x)
-print("Array y:", y)
-print("Indices where x >= y:", indices)
-```
-
-![Program screenshot](images/02_find_indices_program.png)
-
+indices = np.where((x > y) | (x == y)) print(indices)
 ### Output
-![Output screenshot](images/02_find_indices_output.png)
 
 ### Result
 The indices satisfying the condition `x >= y` were found successfully.
